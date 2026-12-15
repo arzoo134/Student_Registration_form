@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student registration form</title>
+</head>
+<body>
+    <header>
+        <h1>Student Registration Form</h1>
+        <p>Please fill in your details below.</p>
+    </header>
+    <main>
+        <form>
+            <div>
+            <label for="name">Student name:</label>
+            <input id="name" type="text" placeholder="Enter Name"
+            required>
+            </div>
+
+            <div>
+                <label for="id">Student id:</label>
+                <input id="id" type="text" placeholder="Student id">
+            </div>
+
+            <div>
+                <label for="dob">Date Of Birth:</label>
+                <input id="dob" type="Date" placeholder="DOB"
+                required>
+            </div>
+
+            <div>
+                <label for="Gender">Gender</label>
+                <select id="Gender" required>
+                    <option value="" disabled selected>Select gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="ph">Phone</label>
+                <input id="ph" type="phone" placeholder="Enter phone number:"
+                required>
+            </div>
+
+            <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="Email" required>
+            </div>
+
+            <div>
+                <label for="course">Select your course</label>
+                <select id="course" required>
+                    <option value="" disabled selected>Select your course</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BBA">BBA</option>
+                    <option value="BA">BA</option>
+                    <option value="bsc.">Bsc.</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <button type="submit">Register</button>
+
+
+        </form>
+    </main>
+</body>
+</html>
