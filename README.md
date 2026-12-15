@@ -1,2 +1,12 @@
-# Student_Registration_form
-	An HTML student registration form with labeled fields and required-field validation.
+## A beginner HTML project with fillable registration form. 
+
+
+## What I practised
+
+- HTML forms
+- labeled fields
+- required-field validation.
+
+## How to use it
+
+Download `studentaddform.htm` and open it in your browser.
